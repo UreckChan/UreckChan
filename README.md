@@ -10,7 +10,7 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 - 🌱 Aprendiendo **Python** e **inteligencia artificial** aplicada
 - 📫 Contáctame: **urielgomezbecerril@gmail.com**
 
-🔗 **[Visita mi portafolio](https://ureckchan.github.io/Portfolio/)**
+🔗 **[Portafolio](https://ureck.vercel.app/)** &nbsp;·&nbsp; [Portafolio (versión anterior)](https://ureckchan.github.io/Portfolio/)
 
 ---
 
@@ -18,6 +18,7 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 
 | Proyecto | Descripción | Stack | Enlaces |
 | --- | --- | --- | --- |
+| **Portafolio Personal** | Sitio personal para mostrar mi trabajo, construido con Astro. | Astro · Tailwind | [Ver sitio](https://ureck.vercel.app/) |
 | **Tickets de Incidencias** | App web para gestión y seguimiento de tickets, con interfaz moderna y responsiva. | Next.js · Tailwind | [Código](https://github.com/UreckChan/Tickets-Incidencias) · [Demo](https://tickets-incidencias.vercel.app/) |
 | **Fluxo – Asistente Financiero** | App móvil de finanzas personales 100% offline, publicada en Google Play. | Flutter · Dart | [Google Play](https://play.google.com/store/apps/details?id=com.fluxo.appfinanzas) |
 | **The Simpsons Universe** | App web que consume una API pública con Axios. | React · Axios | [Código](https://github.com/UreckChan/TheSimpsonsUniverse) · [Demo](https://ureckchan.github.io/TheSimpsonsUniverse) |
@@ -30,6 +31,7 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -76,5 +78,5 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 <p>
   <a href="https://www.linkedin.com/in/uriel-gomez-becerril"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:urielgomezbecerril@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://ureckchan.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portafolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://ureck.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
