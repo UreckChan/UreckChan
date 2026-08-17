@@ -4,14 +4,14 @@
 
 ### Desarrollador Full Stack | React · Next.js · Node.js · PostgreSQL
 
-Ingeniero en Desarrollo y Gestión de Software por la **UTSJR**, radicado en Querétaro, México. Construyo aplicaciones web y móviles que se usan en condiciones reales: usuarios que no son técnicos y procesos que ya existían antes que el código.
+Ingeniero en Desarrollo y Gestión de Software por la **UTSJR**, radicado en Querétaro, México. Desarrollo aplicaciones web y móviles con React, Next.js, Node.js y Flutter.
 
-Mi experiencia cubre tres entornos distintos — manufactura en **Mitsubishi Electric**, infraestructura de TI en planta en **LG Innotek** y administración pública en la **Presidencia Municipal de San Juan del Río**, donde hoy desarrollo aplicaciones para trámites municipales y automaticé procesos internos con Node.js reduciendo cerca de un **30%** los tiempos de gestión manual.
+He trabajado en manufactura, en soporte e infraestructura de TI y en administración pública.
 
-- 🔭 Trabajando en **[CarVerso](https://carverso.ureck.dev)**, un comparador técnico de autos con datos oficiales trazables
-- 🏛️ Mantengo **[Alexandria](https://alexandria.ureck.dev)**, mi paquete en npm para dar memoria local a los agentes de IA
-- 🌱 Aprendiendo IA aplicada, y publicando lo que aprendo como herramientas reales
-- 📫 Contáctame: **urielgomezbecerril@gmail.com**
+- 🔭 Trabajando en **[CarVerso](https://carverso.ureck.dev)**, un comparador técnico de autos
+- 🏛️ Mantengo **[Alexandria](https://alexandria.ureck.dev)**, mi paquete en npm para agentes de IA
+- 🌱 Aprendiendo IA aplicada
+- 📫 Contáctame: **urielgomeztrabajo@hotmail.com**
 
 🔗 **[ureck.dev](https://www.ureck.dev)** &nbsp;·&nbsp; [Versión anterior del portafolio](https://ureckchan.github.io/Portfolio/)
 
@@ -21,11 +21,11 @@ Mi experiencia cubre tres entornos distintos — manufactura en **Mitsubishi Ele
 
 | Proyecto | Descripción | Stack | Enlaces |
 | --- | --- | --- | --- |
-| **🏛️ Alexandria** | Bóveda de conocimiento local para agentes de IA. Guarda decisiones, arquitectura y lecciones, las busca por significado en <100 ms y se las devuelve al agente antes de gastar tokens redescubriendo lo que ya sabía. Sin cuentas, sin API keys, sin telemetría. | TypeScript · Node.js · MCP | [Sitio](https://alexandria.ureck.dev) · [Código](https://github.com/UreckChan/alexandria) · [npm](https://www.npmjs.com/package/@ureck/alexandria) |
-| **🚗 CarVerso** | Comparador técnico de autos del mercado mexicano, contra la desinformación al comprar coche. Percentiles sobre el catálogo completo en vez de puntuaciones inventadas, y cada cifra enlaza a su fuente oficial. | Next.js 16 · React 19 · PostgreSQL | [Sitio](https://carverso.ureck.dev) |
-| **💰 Fluxo** | App Android de finanzas personales 100% offline: sin cuenta que crear ni servidor detrás, los movimientos se guardan en el propio teléfono. Publicada en Google Play. | Flutter · Dart | [Google Play](https://play.google.com/store/apps/details?id=com.fluxo.appfinanzas) |
-| **🎫 Tickets de Incidencias** | Mesa de ayuda para registrar incidencias y seguirlas hasta su cierre. Nace de un problema que viví haciendo soporte de TI. | Next.js · Tailwind | [Demo](https://tickets-incidencias.vercel.app/) · [Código](https://github.com/UreckChan/Tickets-Incidencias) |
-| **🐧 Portafolio Club Penguin** | Mi portafolio actual: en vez de una página más, una isla jugable con pingüino animado por sprite sheets, bilingüe es/en. | Astro · CSS | [Sitio](https://www.ureck.dev) |
+| **🏛️ Alexandria** | Bóveda de conocimiento local para agentes de IA. Guarda decisiones, arquitectura y lecciones, y las busca por significado para ahorrar tokens entre sesiones. Funciona 100% local. | TypeScript · Node.js · MCP | [Sitio](https://alexandria.ureck.dev) · [Código](https://github.com/UreckChan/alexandria) · [npm](https://www.npmjs.com/package/@ureck/alexandria) |
+| **🚗 CarVerso** | Comparador técnico de autos del mercado mexicano. Compara hasta tres versiones por percentil sobre el catálogo completo, y cada dato enlaza a su fuente oficial. | Next.js 16 · React 19 · PostgreSQL | [Sitio](https://carverso.ureck.dev) |
+| **💰 Fluxo** | App Android de finanzas personales 100% offline. Los datos se guardan en el propio teléfono. Publicada en Google Play. | Flutter · Dart | [Google Play](https://play.google.com/store/apps/details?id=com.fluxo.appfinanzas) |
+| **🎫 Tickets de Incidencias** | Sistema web para registrar incidencias y darles seguimiento hasta su cierre. | Next.js · Tailwind | [Demo](https://tickets-incidencias.vercel.app/) · [Código](https://github.com/UreckChan/Tickets-Incidencias) |
+| **🐧 Portafolio Club Penguin** | Mi portafolio actual, con tema de Club Penguin: pingüino animado, chat y navegación temática. Bilingüe es/en. | Astro · CSS | [Sitio](https://www.ureck.dev) |
 | **🍩 The Simpsons Universe** | App en React que consume la API pública de Los Simpson con axios. | React · Axios | [Demo](https://ureckchan.github.io/TheSimpsonsUniverse) · [Código](https://github.com/UreckChan/TheSimpsonsUniverse) |
 | **🗡️ Mímir CLI** | Agente de código autónomo con 4 roles, empaquetado como CLI y app de escritorio. | JavaScript · Tauri | [Sitio](https://ureckchan.github.io/mimir-cli/) · [Código](https://github.com/UreckChan/mimir-cli) |
 
@@ -83,8 +83,27 @@ Mi experiencia cubre tres entornos distintos — manufactura en **Mitsubishi Ele
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UreckChan&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UreckChan&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/UreckChan?style=for-the-badge&logo=github&color=1F6FEB&labelColor=0D1117" />
+  <img src="https://img.shields.io/github/stars/UreckChan?style=for-the-badge&logo=github&color=F1C40F&labelColor=0D1117" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UreckChan&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=UreckChan&theme=tokyonight" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=UreckChan&theme=tokyonight" />
+</p>
+
+---
+
+### ☕ Apóyame
+
+Alexandria y el resto de mis proyectos son de código abierto y gratuitos. Si alguno te sirvió, puedes invitarme un café — ayuda a que les siga dedicando tiempo.
+
+<p>
+  <a href="https://buymeacoffee.com/ureck"><img src="https://img.shields.io/badge/Invítame%20un%20café-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
 </p>
 
 ---
@@ -93,7 +112,8 @@ Mi experiencia cubre tres entornos distintos — manufactura en **Mitsubishi Ele
 
 <p>
   <a href="https://www.linkedin.com/in/uriel-gomez-becerril"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:urielgomezbecerril@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:urielgomeztrabajo@hotmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
   <a href="https://www.ureck.dev"><img src="https://img.shields.io/badge/ureck.dev-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.npmjs.com/package/@ureck/alexandria"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/></a>
+  <a href="https://buymeacoffee.com/ureck"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/></a>
 </p>
