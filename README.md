@@ -2,15 +2,18 @@
 
 <img align="right" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWZoY3ZhM3F1cG5uNWlwZGQ0Zzh4ZDJranBxaG93MHl5bzA0bDJkYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HBDT4QSTpveU/giphy.gif" width="35%">
 
-### Desarrollador Full Stack | React · Next.js · Node.js · SQL
+### Desarrollador Full Stack | React · Next.js · Node.js · PostgreSQL
 
-Apasionado por construir aplicaciones web **responsivas, escalables y centradas en el usuario** con **React, Next.js y Node.js**. Actualmente desarrollo soluciones web y móviles para la administración pública, automatizando procesos y optimizando la eficiencia operativa. Siempre aprendiendo algo nuevo.
+Ingeniero en Desarrollo y Gestión de Software por la **UTSJR**, radicado en Querétaro, México. Construyo aplicaciones web y móviles que se usan en condiciones reales: usuarios que no son técnicos y procesos que ya existían antes que el código.
 
-- 🔭 Trabajando en desarrollo web y móvil con React, Next.js y Flutter
-- 🌱 Aprendiendo **Python** e **inteligencia artificial** aplicada
+Mi experiencia cubre tres entornos distintos — manufactura en **Mitsubishi Electric**, infraestructura de TI en planta en **LG Innotek** y administración pública en la **Presidencia Municipal de San Juan del Río**, donde hoy desarrollo aplicaciones para trámites municipales y automaticé procesos internos con Node.js reduciendo cerca de un **30%** los tiempos de gestión manual.
+
+- 🔭 Trabajando en **[CarVerso](https://carverso.ureck.dev)**, un comparador técnico de autos con datos oficiales trazables
+- 🏛️ Mantengo **[Alexandria](https://alexandria.ureck.dev)**, mi paquete en npm para dar memoria local a los agentes de IA
+- 🌱 Aprendiendo IA aplicada, y publicando lo que aprendo como herramientas reales
 - 📫 Contáctame: **urielgomezbecerril@gmail.com**
 
-🔗 **[Portafolio](https://ureck.vercel.app/)** &nbsp;·&nbsp; [Portafolio (versión anterior)](https://ureckchan.github.io/Portfolio/)
+🔗 **[ureck.dev](https://www.ureck.dev)** &nbsp;·&nbsp; [Versión anterior del portafolio](https://ureckchan.github.io/Portfolio/)
 
 ---
 
@@ -18,10 +21,21 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 
 | Proyecto | Descripción | Stack | Enlaces |
 | --- | --- | --- | --- |
-| **Portafolio Personal** | Sitio personal para mostrar mi trabajo, construido con Astro. | Astro · Tailwind | [Ver sitio](https://ureck.vercel.app/) |
-| **Tickets de Incidencias** | App web para gestión y seguimiento de tickets, con interfaz moderna y responsiva. | Next.js · Tailwind | [Código](https://github.com/UreckChan/Tickets-Incidencias) · [Demo](https://tickets-incidencias.vercel.app/) |
-| **Fluxo – Asistente Financiero** | App móvil de finanzas personales 100% offline, publicada en Google Play. | Flutter · Dart | [Google Play](https://play.google.com/store/apps/details?id=com.fluxo.appfinanzas) |
-| **The Simpsons Universe** | App web que consume una API pública con Axios. | React · Axios | [Código](https://github.com/UreckChan/TheSimpsonsUniverse) · [Demo](https://ureckchan.github.io/TheSimpsonsUniverse) |
+| **🏛️ Alexandria** | Bóveda de conocimiento local para agentes de IA. Guarda decisiones, arquitectura y lecciones, las busca por significado en <100 ms y se las devuelve al agente antes de gastar tokens redescubriendo lo que ya sabía. Sin cuentas, sin API keys, sin telemetría. | TypeScript · Node.js · MCP | [Sitio](https://alexandria.ureck.dev) · [Código](https://github.com/UreckChan/alexandria) · [npm](https://www.npmjs.com/package/@ureck/alexandria) |
+| **🚗 CarVerso** | Comparador técnico de autos del mercado mexicano, contra la desinformación al comprar coche. Percentiles sobre el catálogo completo en vez de puntuaciones inventadas, y cada cifra enlaza a su fuente oficial. | Next.js 16 · React 19 · PostgreSQL | [Sitio](https://carverso.ureck.dev) |
+| **💰 Fluxo** | App Android de finanzas personales 100% offline: sin cuenta que crear ni servidor detrás, los movimientos se guardan en el propio teléfono. Publicada en Google Play. | Flutter · Dart | [Google Play](https://play.google.com/store/apps/details?id=com.fluxo.appfinanzas) |
+| **🎫 Tickets de Incidencias** | Mesa de ayuda para registrar incidencias y seguirlas hasta su cierre. Nace de un problema que viví haciendo soporte de TI. | Next.js · Tailwind | [Demo](https://tickets-incidencias.vercel.app/) · [Código](https://github.com/UreckChan/Tickets-Incidencias) |
+| **🐧 Portafolio Club Penguin** | Mi portafolio actual: en vez de una página más, una isla jugable con pingüino animado por sprite sheets, bilingüe es/en. | Astro · CSS | [Sitio](https://www.ureck.dev) |
+| **🍩 The Simpsons Universe** | App en React que consume la API pública de Los Simpson con axios. | React · Axios | [Demo](https://ureckchan.github.io/TheSimpsonsUniverse) · [Código](https://github.com/UreckChan/TheSimpsonsUniverse) |
+| **🗡️ Mímir CLI** | Agente de código autónomo con 4 roles, empaquetado como CLI y app de escritorio. | JavaScript · Tauri | [Sitio](https://ureckchan.github.io/mimir-cli/) · [Código](https://github.com/UreckChan/mimir-cli) |
+
+---
+
+### 📦 Publicado en npm
+
+[![npm](https://img.shields.io/npm/v/@ureck/alexandria?style=for-the-badge&logo=npm&color=CB3837&label=@ureck/alexandria)](https://www.npmjs.com/package/@ureck/alexandria)
+[![downloads](https://img.shields.io/npm/dt/@ureck/alexandria?style=for-the-badge&color=b8860b&label=descargas)](https://www.npmjs.com/package/@ureck/alexandria)
+[![license](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](https://github.com/UreckChan/alexandria/blob/main/LICENSE)
 
 ---
 
@@ -32,6 +46,7 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -46,8 +61,8 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 
 **Bases de datos**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Móvil e IoT**
@@ -61,6 +76,7 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
 
 ---
 
@@ -78,5 +94,6 @@ Apasionado por construir aplicaciones web **responsivas, escalables y centradas 
 <p>
   <a href="https://www.linkedin.com/in/uriel-gomez-becerril"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:urielgomezbecerril@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://ureck.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.ureck.dev"><img src="https://img.shields.io/badge/ureck.dev-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.npmjs.com/package/@ureck/alexandria"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/></a>
 </p>
