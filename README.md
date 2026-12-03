@@ -34,9 +34,17 @@ He trabajado en manufactura, en soporte e infraestructura de TI y en administrac
 
 ### 📦 Publicado en npm
 
+**🏛️ Alexandria** — memoria local para agentes de IA
+
 [![npm](https://img.shields.io/npm/v/@ureck/alexandria?style=for-the-badge&logo=npm&color=CB3837&label=@ureck/alexandria)](https://www.npmjs.com/package/@ureck/alexandria)
 [![downloads](https://img.shields.io/npm/dt/@ureck/alexandria?style=for-the-badge&color=b8860b&label=descargas)](https://www.npmjs.com/package/@ureck/alexandria)
 [![license](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](https://github.com/UreckChan/alexandria/blob/main/LICENSE)
+
+**🎬 Morfeo** — videos verticales con IA o código
+
+[![npm](https://img.shields.io/npm/v/morfeo?style=for-the-badge&logo=npm&color=CB3837&label=morfeo)](https://www.npmjs.com/package/morfeo)
+[![downloads](https://img.shields.io/npm/dt/morfeo?style=for-the-badge&color=b8860b&label=descargas)](https://www.npmjs.com/package/morfeo)
+[![license](https://img.shields.io/badge/licencia-uso%20gratuito-green?style=for-the-badge)](https://github.com/UreckChan/morfeo/blob/main/LICENSE)
 
 ---
 
@@ -115,6 +123,6 @@ Alexandria y el resto de mis proyectos son de código abierto y gratuitos. Si al
   <a href="https://www.linkedin.com/in/uriel-gomez-becerril"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:urielgomeztrabajo@hotmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
   <a href="https://www.ureck.dev"><img src="https://img.shields.io/badge/ureck.dev-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.npmjs.com/package/@ureck/alexandria"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/></a>
+  <a href="https://www.npmjs.com/~ureck"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/></a>
   <a href="https://buymeacoffee.com/ureck"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/></a>
 </p>
