@@ -8,8 +8,9 @@ Ingeniero en Desarrollo y Gestión de Software por la **UTSJR**, radicado en Que
 
 He trabajado en manufactura, en soporte e infraestructura de TI y en administración pública.
 
-- 🔭 Trabajando en **[CarVerso](https://carverso.ureck.dev)**, un comparador técnico de autos
+- 🔭 Trabajando en **[CarVerso](https://carverso.com.mx)**, un comparador técnico de autos
 - 🏛️ Mantengo **[Alexandria](https://alexandria.ureck.dev)**, mi paquete en npm para agentes de IA
+- 🎬 Creé **[Morfeo](https://morfeo.ureck.dev)**, un generador gratuito de videos verticales con IA o código
 - 🌱 Aprendiendo IA aplicada
 - 📫 Contáctame: **urielgomeztrabajo@hotmail.com**
 
@@ -22,12 +23,12 @@ He trabajado en manufactura, en soporte e infraestructura de TI y en administrac
 | Proyecto | Descripción | Stack | Enlaces |
 | --- | --- | --- | --- |
 | **🏛️ Alexandria** | Bóveda de conocimiento local para agentes de IA. Guarda decisiones, arquitectura y lecciones, y las busca por significado para ahorrar tokens entre sesiones. Funciona 100% local. | TypeScript · Node.js · MCP | [Sitio](https://alexandria.ureck.dev) · [Código](https://github.com/UreckChan/alexandria) · [npm](https://www.npmjs.com/package/@ureck/alexandria) |
-| **🚗 CarVerso** | Comparador técnico de autos del mercado mexicano. Compara hasta tres versiones por percentil sobre el catálogo completo, y cada dato enlaza a su fuente oficial. | Next.js 16 · React 19 · PostgreSQL | [Sitio](https://carverso.ureck.dev) |
+| **🚗 CarVerso** | Comparador técnico de autos del mercado mexicano. Compara hasta tres versiones por percentil sobre el catálogo completo, y cada dato enlaza a su fuente oficial. | Next.js 16 · React 19 · PostgreSQL | [Sitio](https://carverso.com.mx) |
+| **🎬 Morfeo** | Generador gratuito de videos verticales para TikTok, Shorts y Reels. Escribes las escenas (o se las pides a tu IA) y Morfeo pone voz, música, subtítulos y animaciones sincronizadas palabra por palabra. 20 estilos y mundos 3D. | React · TypeScript · Node.js | [Sitio](https://morfeo.ureck.dev) · [Código](https://github.com/UreckChan/morfeo) |
 | **💰 Fluxo** | App Android de finanzas personales 100% offline. Los datos se guardan en el propio teléfono. Publicada en Google Play. | Flutter · Dart | [Google Play](https://play.google.com/store/apps/details?id=com.fluxo.appfinanzas) |
 | **🎫 Tickets de Incidencias** | Sistema web para registrar incidencias y darles seguimiento hasta su cierre. | Next.js · Tailwind | [Demo](https://tickets-incidencias.vercel.app/) · [Código](https://github.com/UreckChan/Tickets-Incidencias) |
 | **🐧 Portafolio Club Penguin** | Mi portafolio actual, con tema de Club Penguin: pingüino animado, chat y navegación temática. Bilingüe es/en. | Astro · CSS | [Sitio](https://www.ureck.dev) |
 | **🍩 The Simpsons Universe** | App en React que consume la API pública de Los Simpson con axios. | React · Axios | [Demo](https://ureckchan.github.io/TheSimpsonsUniverse) · [Código](https://github.com/UreckChan/TheSimpsonsUniverse) |
-| **🗡️ Mímir CLI** | Agente de código autónomo con 4 roles, empaquetado como CLI y app de escritorio. | JavaScript · Tauri | [Sitio](https://ureckchan.github.io/mimir-cli/) · [Código](https://github.com/UreckChan/mimir-cli) |
 
 ---
 
